@@ -1,0 +1,59 @@
+# -----------------------------------------------------------------------------
+# Drupal 10 Git Ignore
+# -----------------------------------------------------------------------------
+
+# Ignore sensitive files
+/sites/*/settings*.php
+/sites/*/services*.yml
+/sites/*/files/private/
+/sites/*/files/php/twig/*
+/sites/*/files/config_*/
+
+# Ignore compiled or temporary files
+/sites/*/files/js
+/sites/*/files/css
+/sites/*/files/php
+/sites/*/files/styles
+/sites/*/files/imagecache
+/sites/*/files/tmp
+/sites/*/files/languages
+
+# Ignore vendor and contrib if managed by Composer
+/vendor/
+/core/
+/modules/contrib/
+/themes/contrib/
+/profiles/contrib/
+
+# Ignore node_modules if using frontend tooling
+/node_modules/
+/themes/custom/*/node_modules/
+
+# Ignore build artifacts
+/dist/
+/build/
+/coverage/
+/reports/
+
+# Ignore Composer & Drush artifacts
+/composer.lock
+/drush/contrib/
+/drush/sites/*.yml
+
+# Ignore environment files
+.env
+.env.local
+.env.*.local
+
+# Ignore OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Ignore log and cache files
+*.log
+*.tmp
+*.cache
